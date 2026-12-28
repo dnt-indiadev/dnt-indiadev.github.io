@@ -1,0 +1,9 @@
+.preview/
+node_modules/
+.env*
+*.key
+*.pem
+*.log
+.vscode/
+.DS_Store
+Thumbs.db

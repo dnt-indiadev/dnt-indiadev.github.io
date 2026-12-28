@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 206">
+<defs>
+  <radialGradient id="sky" cx=".5" cy=".6" r=".65"><stop stop-color="#534494"/><stop offset="1" stop-color="#0b1537"/></radialGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#c5e9ff" opacity=".09"/></pattern>
+  <filter id="bloom" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="4"/></filter>
+  <linearGradient id="road" x2="0" y2="1"><stop stop-color="#474278"/><stop offset="1" stop-color="#090e27"/></linearGradient>
+<linearGradient id="red" x2="0" y2="1"><stop stop-color="#ff435f" stop-opacity=".65"/><stop offset="1" stop-color="#d70a63" stop-opacity="0"/></linearGradient>
+<g id="lamp"><path d="M0 0v-65l21 -10h11" fill="none" stroke="#7e99cf" stroke-width="2"/><ellipse cx="29" cy="-75" rx="11" ry="6" filter="url(#bloom)"/><ellipse cx="29" cy="-75" rx="6" ry="2"/></g>
+<g id="car">
+  <path d="M-44 5h16l-4 69h-41zM25 6h17l-5 64H10Z" fill="url(#red)" filter="url(#bloom)"/>
+  <path d="M-47 10v-24l10-6q9-27 16-27h42q9 0 17 27l9 6v24Z" fill="#080f24" stroke="#8b9dd1" stroke-width="1.5"/>
+  <path d="M-33-24l8-18h49l9 18Z" fill="#303758"/><path d="M-46-16h92M-27-6h54" stroke="#47537c" stroke-width="2"/>
+  <path id="lights" d="M-43 -12h21l6 6h-24ZM43 -12H22l-6 6h24Z" fill="#ff405d"/>
+  <use href="#lights" filter="url(#bloom)"/><path d="M-40 -10h16M24 -10h16" stroke="#ffb59c" stroke-width="2"/>
+  <path d="M-11-4h22v5h-22z" fill="#7282b0"/><path d="M-43 10v6h11v-6M32 10v6h11v-6" fill="#03091e"/>
+</g>
+</defs>
+<path fill="url(#sky)" d="M0 0H600V206H0Z"/>
+<path fill="url(#grid)" d="M0 0H600V206H0Z"/>
+<circle cx="392" cy="43" r="16" fill="#b8b9ff"/>
+<path d="M0 34l24 5 45 31 22-10 80 20 39-10 24 8 17-4 48 10 25-15 21 6 49-15 36 5 55-23 56 14 59-43V110H0" fill="#202957"/>
+<path d="M0 50l90 38 65-10 77 12 73-2 43-4 37-10 17 5 94-14 38 6 66-32V108H0" fill="#101936"/>
+<path d="M0 99H600V206H0" fill="url(#road)"/>
+<path d="M0 132 300 97 0 145M600 125 300 97 600 140" fill="#8088d5" opacity=".45"/>
+<path d="M301 100 80 206H55ZM316 100l207 106h25Z" fill="#fff6dc" opacity=".6"/>
+<path d="M312 101l8 105" stroke="#82a1f3" stroke-width="4" stroke-dasharray="9 11 16 20 40 30" opacity=".68"/>
+<g fill="#ffd19e">
+  <use href="#lamp" transform="translate(92 119) scale(1.1)"/><use href="#lamp" transform="translate(187 106) scale(.55)"/>
+  <use href="#lamp" transform="translate(237 100) scale(.32)"/>
+  <use href="#lamp" transform="translate(501 117) scale(-1 1)"/><use href="#lamp" transform="translate(426 105) scale(-.56 .56)"/>
+</g>
+<use href="#car" transform="translate(363 120) scale(.54)"/>
+<use href="#car" transform="translate(242 150)"/>
+<g fill="none" stroke="#74fff4" stroke-width="1.5">
+  <path d="M183 93h118v80H183ZM330 89h67v44h-67Z"/>
+</g>
+<g fill="#74fff4"><path d="M183 77h34v16h-34ZM330 75h28v14h-28Z"/></g>
+<g fill="#082439" font-family="monospace" font-size="12" font-weight="bold"><text x="189" y="89">car</text><text x="333" y="86" font-size="10">car</text></g>
+</svg>

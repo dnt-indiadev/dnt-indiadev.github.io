@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 206">
+<defs>
+  <radialGradient id="sky" cx=".5" cy=".6" r=".65"><stop stop-color="#443575"/><stop offset="1" stop-color="#101631"/></radialGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#c5e9ff" opacity=".09"/></pattern>
+  <filter id="bloom" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="4"/></filter>
+  <linearGradient id="paper" x2=".4" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#75caff"/></linearGradient>
+</defs>
+<path fill="url(#sky)" d="M0 0H600V206H0Z"/>
+<path fill="url(#grid)" d="M0 0H600V206H0Z"/>
+<path d="M0 104c103-118 227 134 133 49S364 26 450 84s-8 92-12 31S568 36 600 59" stroke="#abbbff" stroke-width="2" stroke-dasharray="4 7" fill="none"/>
+<g fill="#262854" stroke="#898efa" stroke-width="1.5"><path d="M103 41h74a12 12 0 0 1 12 12v18a12 12 0 0 1-12 12h-4l3 12-20-12h-53a12 12 0 0 1-12-12V53a12 12 0 0 1 12-12Z"/><path d="M427 109h54a12 12 0 0 1 12 12v18a12 12 0 0 1-12 12h-34l-18 12 2-12h-4a12 12 0 0 1-12-12v-18a12 12 0 0 1 12-12Z"/></g>
+<path d="M110 57h59m-59 11h39" stroke="#ced7ff" stroke-width="3" stroke-linecap="round"/>
+<g fill="#b9dfff"><circle cx="439" cy="130" r="4"/><circle cx="454" cy="130" r="4"/><circle cx="469" cy="130" r="4"/></g>
+<g stroke-linejoin="round" stroke-width="2"><path d="M202 99 383 27l-41 151-61-51-29-11Z" stroke="#cfffff" fill="url(#paper)"/>
+<path d="m252 116 112-73-83 84-12 36Z" fill="#3c78c1"/><path d="m269 163 12-36 20 17Z" fill="#97d1ff"/></g>
+</svg>

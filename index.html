@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#060c22">
+  <meta name="description" content="Nguyễn Thái Dương · Computer vision, mobile apps and automation. Explore my projects and tech stack.">
+  <title>Nguyễn Thái Dương · dnt-indiadev</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/night.webp">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/manrope-latin.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/manrope-vietnamese.woff2">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="night.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="m5 19 14-14M6 5h13v13"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24">
+      <path stroke="none" fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.38c.6.1.82-.26.82-.58v-2.26c-3.34.73-4.04-1.41-4.04-1.41-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.41-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.55 11.55 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.82 1.1.82 2.22v3.32c0 .32.21.69.83.58A12 12 0 0 0 12 .3Z"/>
+    </symbol>
+  </svg>
+  <canvas id="night" aria-hidden="true"></canvas>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top"><img src="assets/mark.svg" width="34" height="28" alt="">dnt-indiadev</a>
+      <nav id="nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#stack">Tech stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="effects" type="button" role="switch" aria-checked="false" aria-label="Visual effects" hidden>
+        <svg aria-hidden="true"><path d="m9 5 1.9 6.1L17 13l-6.1 1.9L9 21l-1.9-6.1L1 13l6.1-1.9ZM18 1v7m-3.5-3.5h7M19 16v5m-2.5-2.5h5"/></svg>
+        Effects <span></span>
+      </button>
+      <button type="button" id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu" hidden>
+        <svg aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg>
+      </button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="name">
+      <div class="wrap stage">
+        <div class="intro" data-clear>
+          <p class="terminal"><span aria-hidden="true">&gt;</span> <span id="typing">Exploring computer vision</span><i aria-hidden="true"></i></p>
+          <h1 id="name" lang="vi">Nguyễn<br><span>Thái Dương</span></h1>
+          <p class="role">AI Engineering <b>·</b> Software <b>·</b> Automation</p>
+          <div class="actions">
+            <a class="btn primary" href="#projects">View projects <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="btn" href="https://github.com/dnt-indiadev"><svg aria-hidden="true"><use href="#github"/></svg> GitHub</a>
+          </div>
+        </div>
+        <div class="orbit" aria-hidden="true"><img src="assets/orbit.svg" alt="" width="440" height="380"></div>
+      </div>
+      <a class="explore" href="#about" aria-label="Scroll to About me"><svg aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></a>
+    </section>
+
+    <section id="about" class="wrap split">
+      <h2 data-clear><span>01</span>About me</h2>
+      <p data-clear>I’m <strong>Dương</strong>, a developer working on computer vision, mobile apps and automation. I use <strong>Python</strong> to investigate why detectors miss cars at night and <strong>Flutter</strong> to build tools people can use offline.</p>
+    </section>
+
+    <section id="projects" class="wrap block">
+      <h2 data-clear><span>02</span>Featured projects</h2>
+      <div class="projects">
+        <a class="project" href="https://github.com/dnt-indiadev/K4-L2-DAY08-NguyenThaiDuong-2A202602190-AIAssistedAnnotation">
+          <img src="assets/traffic.svg" alt="" width="600" height="206">
+          <div class="details">
+            <h3>Night traffic detection <svg aria-hidden="true"><use href="#external"/></svg></h3>
+            <p>Fine-tuning on 12 images raised precision from 92.5% to 98.8%, but recall fell from 48.9% to 20.6%. The lab used model-generated labels on 20 test images.</p>
+            <ul><li>Python</li><li>YOLOv8</li><li>CVAT</li></ul>
+          </div>
+        </a>
+        <a class="project" href="https://github.com/dnt-indiadev/K4-L2-DAY14-NguyenThaiDuong-2A202602190-RobotaxiTrackingFusion">
+          <img src="assets/tracking.svg" alt="" width="600" height="206">
+          <div class="details">
+            <h3>Robotaxi tracking <svg aria-hidden="true"><use href="#external"/></svg></h3>
+            <p>Track a vehicle across frames and project its 3D bounding box onto the front camera view to spot alignment errors.</p>
+            <ul><li>3D annotation</li><li>Camera</li><li>LiDAR</li></ul>
+          </div>
+        </a>
+        <a class="project" href="https://github.com/dnt-indiadev/TTCN-G32-PersonalManagementPurchase">
+          <img src="assets/wallet.svg" alt="" width="600" height="206">
+          <div class="details">
+            <h3>Money Checker <svg aria-hidden="true"><use href="#external"/></svg></h3>
+            <p>An offline expense tracker for multiple wallets and currencies. Backup tests check that imports skip duplicates and preserve existing records if a file is corrupt.</p>
+            <ul><li>Flutter</li><li>Dart</li><li>Hive</li></ul>
+          </div>
+        </a>
+        <a class="project" href="https://github.com/dnt-indiadev/duong2406_bot">
+          <img src="assets/telegram.svg" alt="" width="600" height="206">
+          <div class="details">
+            <h3>Telegram reply bot <svg aria-hidden="true"><use href="#external"/></svg></h3>
+            <p>A bot that sends incoming text to the OpenAI API and posts the reply in the same Telegram chat.</p>
+            <ul><li>Node.js</li><li>Telegraf</li><li>OpenAI API</li></ul>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section id="stack" class="wrap split">
+      <h2 data-clear><span>03</span>Tech stack</h2>
+      <dl data-clear>
+        <div><dt>Mobile</dt><dd>Flutter, Dart, Provider, Riverpod, GoRouter</dd></div>
+        <div><dt>Storage &amp; APIs</dt><dd>SQLite, Drift, Hive, FastAPI, SQLAlchemy</dd></div>
+        <div><dt>Computer vision</dt><dd>Python, YOLOv8, CVAT, Jupyter</dd></div>
+        <div><dt>Web &amp; bots</dt><dd>TypeScript, Three.js, Vite, JavaScript, Node.js, Telegraf</dd></div>
+        <div><dt>Testing &amp; CI</dt><dd>Flutter widget tests, Python unittest, Git, GitHub Actions</dd></div>
+      </dl>
+    </section>
+    <section id="contact">
+      <div class="wrap split">
+        <h2 data-clear><span>04</span>Contact</h2>
+        <div data-clear>
+          <a class="hello" href="https://github.com/dnt-indiadev/dnt-indiadev/issues">Say hello on GitHub <svg aria-hidden="true"><use href="#external"/></svg></a>
+          <a class="handle" href="https://github.com/dnt-indiadev"><svg aria-hidden="true"><use href="#github"/></svg> @dnt-indiadev</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="28" height="24">dnt-indiadev</a>
+    <a class="top" href="#top">Back to top <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </footer>
+</body>
+</html>

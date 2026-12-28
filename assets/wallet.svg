@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 206">
+<defs>
+  <radialGradient id="sky" cx=".5" cy=".6" r=".65"><stop stop-color="#184c63"/><stop offset="1" stop-color="#091b31"/></radialGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#c5e9ff" opacity=".09"/></pattern>
+  <filter id="bloom" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="4"/></filter>
+  <linearGradient id="leather" x2=".68" y2="1"><stop stop-color="#48cebf"/><stop offset="1" stop-color="#106280"/></linearGradient>
+</defs>
+<path fill="url(#sky)" d="M0 0H600V206H0Z"/>
+<path fill="url(#grid)" d="M0 0H600V206H0Z"/>
+<g stroke="#57e8dc" fill="none" opacity=".35">
+  <circle cx="300" cy="102" r="132" stroke-dasharray="2 5"/><circle cx="300" cy="102" r="117"/>
+  <path d="m0 155 66-73 56 22 47-37 35 15 181-7 48 18 56-44 32 20 79-50" stroke-width="2"/>
+</g>
+<g fill="none" stroke-width="2" stroke="#79e7cc"><circle cx="122" cy="104" r="4"/><circle cx="489" cy="49" r="4"/></g>
+<g transform="rotate(-8 300 103)">
+  <rect x="212" y="43" width="164" height="125" rx="19" fill="#132648" stroke="#5ccdd1" stroke-width="2"/>
+  <g transform="rotate(-12 300 103)"><rect x="232" y="29" width="129" height="82" rx="9" fill="#8378ec" stroke="#d9daff"/><path d="M232 45h129v17H232Z" fill="#473b93"/></g>
+  <rect x="223" y="55" width="136" height="73" rx="7" fill="#a9ffe7"/>
+  <rect x="212" y="69" width="174" height="105" rx="16" fill="url(#leather)" stroke="#85fff0" stroke-width="2"/>
+  <rect x="220" y="77" width="158" height="89" rx="11" fill="none" stroke="#c2fff3" stroke-dasharray="3 4" opacity=".6"/>
+  <path d="M338 105h53v37h-53a18.5 18.5 0 0 1 0-37" fill="#122c50" stroke="#99ffed" stroke-width="2"/>
+  <circle cx="341" cy="123" r="7" fill="#74f1cf"/><path d="M237 142h54" stroke="#a4ffe9" stroke-width="4" stroke-linecap="round"/>
+</g>
+</svg>

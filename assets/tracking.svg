@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 206">
+<defs>
+  <radialGradient id="sky" cx=".5" cy=".6" r=".65"><stop stop-color="#133873"/><stop offset="1" stop-color="#0c1636"/></radialGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#c5e9ff" opacity=".09"/></pattern>
+  <filter id="bloom" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="4"/></filter>
+  <g id="wheel" transform="skewY(-22)"><ellipse rx="14" ry="18" fill="#091932"/><ellipse rx="7" ry="11" fill="#366aa0"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0H600V206H0Z"/>
+<path fill="url(#grid)" d="M0 0H600V206H0Z"/>
+<g fill="none" stroke="#5f9fda" stroke-opacity=".33">
+  <path d="m0 50 340 156m-240-206 400 184M0 117l193 89M252 0l348 160M414 0l186 86M0 192 455 0M0 121 289 0M129 206 600 8M314 206 600 86M473 206l127-53"/>
+  <path d="M-30 168 425-24M124 231 620 22" stroke-dasharray="24 12" stroke-width="3"/>
+</g>
+<ellipse cx="300" cy="112" rx="206" ry="74" fill="none" stroke="#56ddf6" opacity=".33" stroke-dasharray="2 8"/>
+<ellipse cx="300" cy="112" rx="163" ry="56" fill="none" stroke="#56ddf6" opacity=".24"/>
+<path d="M298 109 20 154 119 206Z" fill="#5ee5ff" opacity=".08"/>
+<g fill="#70e2ff" opacity=".52"><circle cx="144" cy="110" r="3"/><circle cx="84" cy="141" r="3"/><circle cx="512" cy="145" r="3"/><circle cx="457" cy="60" r="3"/></g>
+<g fill="none" stroke="#bcaaff" stroke-dasharray="4 4"><path d="M170 104l178-74 92 42-179 76zM170 104v48l178-74V30m0 48 92 42"/></g>
+<g transform="translate(0 6)" stroke="#a4eeff" stroke-width="1.3" stroke-linejoin="round">
+  <path d="M193 134v-22l37-23 36-35 50-21 36 3 60 30v30l-156 67Z" fill="#1765a5"/>
+  <path d="M193 112l60 26 157-68-62-29-40 7-42 6-36 35Z" fill="#4596be"/>
+  <path d="M227 91l37-37 50-21 55 25-51 22-32 38Z" fill="#184777"/>
+  <path d="M232 90l33-30 45 21-26 32ZM324 82l-25 30 39-17 3-20Zm23-10-3 21 39-17-13-14Z" fill="#14294e"/>
+  <path d="M193 112l60 26v24l-60-27ZM193 113l36-20 57 25-33 20Z" fill="#247cb0"/>
+  <path d="m199 119 14 6v6l-14-6ZM231 133l15 6v6l-15-6Z" fill="#a1ffff"/>
+  <use href="#wheel" transform="translate(285 146)"/><use href="#wheel" transform="translate(386 102)"/>
+</g>
+<g fill="none" stroke="#6bffeb" stroke-width="1.8"><path d="M170 83 348 9l92 42-179 76Z M170 83v69l91 42v-67m0 67 179-74V51"/></g>
+<g fill="#dcfff6"><circle cx="170" cy="83" r="3"/><circle cx="348" cy="9" r="3"/><circle cx="261" cy="127" r="3"/><circle cx="440" cy="51" r="3"/><circle cx="261" cy="194" r="3"/><circle cx="440" cy="120" r="3"/></g>
+</svg>
